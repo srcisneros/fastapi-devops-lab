@@ -6,7 +6,10 @@ devices = [
 ]
 @app.get("/devices")
 def get_devices():
-        return devices
+	return sorted(
+		devices,
+		key=lambda d: d["hostname"]
+	)
 
 @app.post("/devices")
 def add_device(device: dict):
