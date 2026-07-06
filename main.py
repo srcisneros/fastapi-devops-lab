@@ -1,3 +1,4 @@
+
 from fastapi import FastAPI
 app = FastAPI()
 devices = [
@@ -6,7 +7,10 @@ devices = [
 ]
 @app.get("/devices")
 def get_devices():
-        return devices
+	return {
+		"total": len(devices),
+		"devices": devices
+	}
 
 @app.post("/devices")
 def add_device(device: dict):
