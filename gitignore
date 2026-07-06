@@ -1,0 +1,11 @@
+# Entorno virtual
+devops/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Logs
+*.log
+# Variables de entorno
+.env
