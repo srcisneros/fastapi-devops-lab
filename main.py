@@ -7,3 +7,11 @@ devices = [
 @app.get("/devices")
 def get_devices():
         return devices
+
+@app.post("/devices")
+def add_device(device: dict):
+	devices.append(device)
+	return {
+		"message": "Device added",
+		"device": device
+}
